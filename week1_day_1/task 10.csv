@@ -1,0 +1,4 @@
+"0","id","INTEGER","0","null","1"
+"1","student_name","TEXT","0","null","0"
+"2","branch","TEXT","0","null","0"
+"3","marks","INTEGER","0","null","0"
